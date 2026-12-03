@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "ENGR 000 — Made Up Engineering Course",
-  "exportedAt": "2026-12-03T07:07:38.489Z",
+  "exportedAt": "2026-12-03T07:35:47.790Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -18,10 +18,10 @@
   ],
   "sections": [
     {
-      "id": "sec-course-info",
-      "title": "Course Info & Syllabus",
+      "id": "sec-campaign-info",
+      "title": "campaign info",
       "color": "#800000",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-syllabus",
@@ -60,95 +60,66 @@
       ]
     },
     {
-      "id": "sec-week-1",
-      "title": "Week 1",
+      "id": "sec-session-1",
+      "title": "Session 1",
       "color": "#800000",
-      "expanded": false,
-      "subsections": [
-        {
-          "id": "sub-w1-lec",
-          "title": "Lectures",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w1-wed",
-              "title": "Wednesday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w1-wed-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w1-fri",
-              "title": "Friday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w1-fri-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "sub-w1-asgn",
-          "title": "Assignments",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w1-asgn1",
-              "title": "Week 1 Assignment",
-              "published": true,
-              "format": "a4",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w1-asgn1-s1",
-                  "format": "a4",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec-week-2",
-      "title": "Week 2",
-      "color": "#991b1b",
       "expanded": true,
       "subsections": [
         {
-          "id": "sub-w2-lec",
-          "title": "Lectures",
+          "id": "sub-w1-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w2-mon",
-              "title": "Monday",
+              "id": "page-w1-main",
+              "title": "Main",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w2-mon-s1",
+                  "id": "page-w1-main-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-w1-welcome",
+                      "type": "markdown",
+                      "title": "Lecture 1",
+                      "x": 34,
+                      "y": 52,
+                      "w": 534,
+                      "h": 211,
+                      "content": "# Week 1 — Monday Lecture\n\n### Learning Objectives\n- Formulate equations of motion for 1-DOF mechanical systems\n- Evaluate natural frequency $\\omega_n = \\sqrt{k/m}$ and damping ratio $\\zeta = \\frac{c}{2\\sqrt{km}}$\n- Simulate step and harmonic responses interactively"
+                    },
+                    {
+                      "id": "card-1796092022956",
+                      "type": "code",
+                      "title": "Code Block",
+                      "language": "Python",
+                      "x": 653,
+                      "y": 62,
+                      "w": 551,
+                      "h": 528,
+                      "code": "import numpy as np\nimport matplotlib.pyplot as plt\n\nt = np.linspace(0, 10, 400)\nzeta, wn = 0.15, 2 * np.pi\ny = np.exp(-zeta * wn * t) * np.cos(wn * np.sqrt(1 - zeta**2) * t)\n\nplt.figure(figsize=(5.5, 2.6), dpi=130)\nplt.plot(t, y, color='#800000', lw=2, label='Response x(t)')\nplt.plot(t, np.exp(-zeta * wn * t), '--', color='#64748b', lw=1, label='Envelope')\nplt.grid(True, alpha=0.35)\nplt.xlabel('Time (s)'); plt.ylabel('Amplitude')\nplt.title('Underdamped Harmonic Response')\nplt.legend(loc='upper right')\nplt.tight_layout()\nplt.show()",
+                      "dataFiles": [],
+                      "outputImage": null,
+                      "outputText": null
+                    }
+                  ],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w1-target",
+              "title": "Target",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w1-target-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -157,14 +128,14 @@
               ]
             },
             {
-              "id": "page-w2-wed",
-              "title": "Wednesday",
+              "id": "page-w1-assets",
+              "title": "Assets",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w2-wed-s1",
+                  "id": "page-w1-assets-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -173,77 +144,14 @@
               ]
             },
             {
-              "id": "page-w2-fri",
-              "title": "Friday",
+              "id": "page-w1-update",
+              "title": "Update",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w2-fri-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec-week-3",
-      "title": "Week 3",
-      "color": "#660000",
-      "expanded": false,
-      "subsections": [
-        {
-          "id": "sub-w3-lec",
-          "title": "Lectures",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w3-mon",
-              "title": "Monday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w3-mon-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w3-wed",
-              "title": "Wednesday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w3-wed-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w3-fri",
-              "title": "Friday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w3-fri-s1",
+                  "id": "page-w1-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -254,19 +162,19 @@
           ]
         },
         {
-          "id": "sub-w3-asgn",
-          "title": "Assignments",
+          "id": "sub-w1-tasks",
+          "title": "Tasks",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w3-asgn1",
-              "title": "Week 3 Assignment",
+              "id": "page-w1-tasks1",
+              "title": "Mission 1 Tasks",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w3-asgn1-s1",
+                  "id": "page-w1-tasks1-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
@@ -279,369 +187,25 @@
       ]
     },
     {
-      "id": "sec-week-4",
-      "title": "Week 4",
-      "color": "#b91c1c",
-      "expanded": false,
-      "subsections": [
-        {
-          "id": "sub-w4-lec",
-          "title": "Lectures",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w4-mon",
-              "title": "Monday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w4-mon-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w4-wed",
-              "title": "Wednesday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w4-wed-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w4-fri",
-              "title": "Friday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w4-fri-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "sub-w4-asgn",
-          "title": "Assignments",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w4-asgn1",
-              "title": "Week 4 Assignment",
-              "published": true,
-              "format": "a4",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w4-asgn1-s1",
-                  "format": "a4",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec-week-5",
-      "title": "Week 5",
-      "color": "#7f1d1d",
-      "expanded": false,
-      "subsections": [
-        {
-          "id": "sub-w5-lec",
-          "title": "Lectures",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w5-mon",
-              "title": "Monday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w5-mon-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w5-wed",
-              "title": "Wednesday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w5-wed-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w5-fri",
-              "title": "Friday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w5-fri-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "sub-w5-asgn",
-          "title": "Assignments",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w5-asgn1",
-              "title": "Week 5 Assignment",
-              "published": true,
-              "format": "a4",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w5-asgn1-s1",
-                  "format": "a4",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec-week-6",
-      "title": "Week 6",
-      "color": "#a16207",
-      "expanded": false,
-      "subsections": [
-        {
-          "id": "sub-w6-lec",
-          "title": "Lectures",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w6-mon",
-              "title": "Monday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w6-mon-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w6-wed",
-              "title": "Wednesday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w6-wed-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w6-fri",
-              "title": "Friday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w6-fri-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "sub-w6-asgn",
-          "title": "Assignments",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w6-asgn1",
-              "title": "Week 6 Assignment",
-              "published": true,
-              "format": "a4",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w6-asgn1-s1",
-                  "format": "a4",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec-week-7",
-      "title": "Week 7",
-      "color": "#800000",
-      "expanded": false,
-      "subsections": [
-        {
-          "id": "sub-w7-lec",
-          "title": "Lectures",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w7-mon",
-              "title": "Monday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w7-mon-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w7-wed",
-              "title": "Wednesday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w7-wed-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w7-fri",
-              "title": "Friday",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w7-fri-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "sub-w7-asgn",
-          "title": "Assignments",
-          "expanded": true,
-          "pages": [
-            {
-              "id": "page-w7-asgn1",
-              "title": "Week 7 Assignment",
-              "published": true,
-              "format": "a4",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w7-asgn1-s1",
-                  "format": "a4",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec-week-8",
-      "title": "Week 8",
+      "id": "sec-session-2",
+      "title": "Session 2",
       "color": "#991b1b",
       "expanded": false,
       "subsections": [
         {
-          "id": "sub-w8-lec",
-          "title": "Lectures",
+          "id": "sub-w2-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w8-mon",
-              "title": "Monday",
+              "id": "page-w2-main",
+              "title": "Main",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w8-mon-s1",
+                  "id": "page-w2-main-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -650,14 +214,14 @@
               ]
             },
             {
-              "id": "page-w8-wed",
-              "title": "Wednesday",
+              "id": "page-w2-target",
+              "title": "Target",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w8-wed-s1",
+                  "id": "page-w2-target-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -666,14 +230,30 @@
               ]
             },
             {
-              "id": "page-w8-fri",
-              "title": "Friday",
+              "id": "page-w2-assets",
+              "title": "Assets",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w8-fri-s1",
+                  "id": "page-w2-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w2-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w2-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -684,19 +264,19 @@
           ]
         },
         {
-          "id": "sub-w8-asgn",
-          "title": "Assignments",
+          "id": "sub-w2-tasks",
+          "title": "Tasks",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w8-asgn1",
-              "title": "Week 8 Assignment",
+              "id": "page-w2-tasks1",
+              "title": "Mission 2 Tasks",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w8-asgn1-s1",
+                  "id": "page-w2-tasks1-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
@@ -709,25 +289,25 @@
       ]
     },
     {
-      "id": "sec-week-9",
-      "title": "Week 9",
+      "id": "sec-session-3",
+      "title": "Session 3",
       "color": "#660000",
       "expanded": false,
       "subsections": [
         {
-          "id": "sub-w9-lec",
-          "title": "Lectures",
+          "id": "sub-w3-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w9-mon",
-              "title": "Monday",
+              "id": "page-w3-main",
+              "title": "Main",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w9-mon-s1",
+                  "id": "page-w3-main-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -736,14 +316,14 @@
               ]
             },
             {
-              "id": "page-w9-wed",
-              "title": "Wednesday",
+              "id": "page-w3-target",
+              "title": "Target",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w9-wed-s1",
+                  "id": "page-w3-target-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -752,14 +332,30 @@
               ]
             },
             {
-              "id": "page-w9-fri",
-              "title": "Friday",
+              "id": "page-w3-assets",
+              "title": "Assets",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w9-fri-s1",
+                  "id": "page-w3-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w3-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w3-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -770,19 +366,19 @@
           ]
         },
         {
-          "id": "sub-w9-asgn",
-          "title": "Assignments",
+          "id": "sub-w3-tasks",
+          "title": "Tasks",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w9-asgn1",
-              "title": "Week 9 Assignment",
+              "id": "page-w3-tasks1",
+              "title": "Mission 3 Tasks",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w9-asgn1-s1",
+                  "id": "page-w3-tasks1-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
@@ -795,25 +391,25 @@
       ]
     },
     {
-      "id": "sec-week-10",
-      "title": "Week 10",
+      "id": "sec-session-4",
+      "title": "Session 4",
       "color": "#b91c1c",
       "expanded": false,
       "subsections": [
         {
-          "id": "sub-w10-lec",
-          "title": "Lectures",
+          "id": "sub-w4-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w10-mon",
-              "title": "Monday",
+              "id": "page-w4-main",
+              "title": "Main",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w10-mon-s1",
+                  "id": "page-w4-main-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -822,14 +418,14 @@
               ]
             },
             {
-              "id": "page-w10-wed",
-              "title": "Wednesday",
+              "id": "page-w4-target",
+              "title": "Target",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w10-wed-s1",
+                  "id": "page-w4-target-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -838,14 +434,30 @@
               ]
             },
             {
-              "id": "page-w10-fri",
-              "title": "Friday",
+              "id": "page-w4-assets",
+              "title": "Assets",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w10-fri-s1",
+                  "id": "page-w4-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w4-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w4-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -856,19 +468,19 @@
           ]
         },
         {
-          "id": "sub-w10-asgn",
-          "title": "Assignments",
+          "id": "sub-w4-tasks",
+          "title": "Tasks",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w10-asgn1",
-              "title": "Week 10 Assignment",
+              "id": "page-w4-tasks1",
+              "title": "Mission 4 Tasks",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w10-asgn1-s1",
+                  "id": "page-w4-tasks1-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
@@ -881,25 +493,25 @@
       ]
     },
     {
-      "id": "sec-week-11",
-      "title": "Week 11",
+      "id": "sec-session-5",
+      "title": "Session 5",
       "color": "#7f1d1d",
       "expanded": false,
       "subsections": [
         {
-          "id": "sub-w11-lec",
-          "title": "Lectures",
+          "id": "sub-w5-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w11-mon",
-              "title": "Monday",
+              "id": "page-w5-main",
+              "title": "Main",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w11-mon-s1",
+                  "id": "page-w5-main-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -908,14 +520,14 @@
               ]
             },
             {
-              "id": "page-w11-wed",
-              "title": "Wednesday",
+              "id": "page-w5-target",
+              "title": "Target",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w11-wed-s1",
+                  "id": "page-w5-target-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -924,14 +536,30 @@
               ]
             },
             {
-              "id": "page-w11-fri",
-              "title": "Friday",
+              "id": "page-w5-assets",
+              "title": "Assets",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w11-fri-s1",
+                  "id": "page-w5-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w5-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w5-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -942,19 +570,19 @@
           ]
         },
         {
-          "id": "sub-w11-asgn",
-          "title": "Assignments",
+          "id": "sub-w5-tasks",
+          "title": "Tasks",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w11-asgn1",
-              "title": "Week 11 Assignment",
+              "id": "page-w5-tasks1",
+              "title": "Mission 5 Tasks",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w11-asgn1-s1",
+                  "id": "page-w5-tasks1-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
@@ -967,25 +595,25 @@
       ]
     },
     {
-      "id": "sec-week-12",
-      "title": "Week 12",
+      "id": "sec-session-6",
+      "title": "Session 6",
       "color": "#a16207",
       "expanded": false,
       "subsections": [
         {
-          "id": "sub-w12-lec",
-          "title": "Lectures",
+          "id": "sub-w6-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w12-mon",
-              "title": "Monday",
+              "id": "page-w6-main",
+              "title": "Main",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w12-mon-s1",
+                  "id": "page-w6-main-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -994,14 +622,14 @@
               ]
             },
             {
-              "id": "page-w12-wed",
-              "title": "Wednesday",
+              "id": "page-w6-target",
+              "title": "Target",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w12-wed-s1",
+                  "id": "page-w6-target-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1010,14 +638,30 @@
               ]
             },
             {
-              "id": "page-w12-fri",
-              "title": "Friday",
+              "id": "page-w6-assets",
+              "title": "Assets",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w12-fri-s1",
+                  "id": "page-w6-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w6-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w6-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1028,19 +672,19 @@
           ]
         },
         {
-          "id": "sub-w12-asgn",
-          "title": "Assignments",
+          "id": "sub-w6-tasks",
+          "title": "Tasks",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w12-asgn1",
-              "title": "Week 12 Assignment",
+              "id": "page-w6-tasks1",
+              "title": "Mission 6 Tasks",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w12-asgn1-s1",
+                  "id": "page-w6-tasks1-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
@@ -1053,25 +697,25 @@
       ]
     },
     {
-      "id": "sec-week-13",
-      "title": "Week 13",
+      "id": "sec-session-7",
+      "title": "Session 7",
       "color": "#800000",
       "expanded": false,
       "subsections": [
         {
-          "id": "sub-w13-lec",
-          "title": "Lectures",
+          "id": "sub-w7-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w13-mon",
-              "title": "Monday",
+              "id": "page-w7-main",
+              "title": "Main",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w13-mon-s1",
+                  "id": "page-w7-main-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1080,14 +724,14 @@
               ]
             },
             {
-              "id": "page-w13-wed",
-              "title": "Wednesday",
+              "id": "page-w7-target",
+              "title": "Target",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w13-wed-s1",
+                  "id": "page-w7-target-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1096,14 +740,30 @@
               ]
             },
             {
-              "id": "page-w13-fri",
-              "title": "Friday",
+              "id": "page-w7-assets",
+              "title": "Assets",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w13-fri-s1",
+                  "id": "page-w7-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w7-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w7-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1114,19 +774,19 @@
           ]
         },
         {
-          "id": "sub-w13-asgn",
-          "title": "Assignments",
+          "id": "sub-w7-tasks",
+          "title": "Tasks",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w13-asgn1",
-              "title": "Week 13 Assignment",
+              "id": "page-w7-tasks1",
+              "title": "Mission 7 Tasks",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w13-asgn1-s1",
+                  "id": "page-w7-tasks1-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
@@ -1139,25 +799,25 @@
       ]
     },
     {
-      "id": "sec-week-14",
-      "title": "Week 14",
+      "id": "sec-session-8",
+      "title": "Session 8",
       "color": "#991b1b",
       "expanded": false,
       "subsections": [
         {
-          "id": "sub-w14-lec",
-          "title": "Lectures",
+          "id": "sub-w8-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w14-mon",
-              "title": "Monday",
+              "id": "page-w8-main",
+              "title": "Main",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w14-mon-s1",
+                  "id": "page-w8-main-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1166,14 +826,14 @@
               ]
             },
             {
-              "id": "page-w14-wed",
-              "title": "Wednesday",
+              "id": "page-w8-target",
+              "title": "Target",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w14-wed-s1",
+                  "id": "page-w8-target-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1182,14 +842,30 @@
               ]
             },
             {
-              "id": "page-w14-fri",
-              "title": "Friday",
+              "id": "page-w8-assets",
+              "title": "Assets",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w14-fri-s1",
+                  "id": "page-w8-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w8-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w8-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1200,19 +876,19 @@
           ]
         },
         {
-          "id": "sub-w14-asgn",
-          "title": "Assignments",
+          "id": "sub-w8-tasks",
+          "title": "Tasks",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w14-asgn1",
-              "title": "Week 14 Assignment",
+              "id": "page-w8-tasks1",
+              "title": "Mission 8 Tasks",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w14-asgn1-s1",
+                  "id": "page-w8-tasks1-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
@@ -1225,25 +901,25 @@
       ]
     },
     {
-      "id": "sec-week-15",
-      "title": "Week 15",
+      "id": "sec-session-9",
+      "title": "Session 9",
       "color": "#660000",
       "expanded": false,
       "subsections": [
         {
-          "id": "sub-w15-lec",
-          "title": "Lectures",
+          "id": "sub-w9-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w15-mon",
-              "title": "Monday",
+              "id": "page-w9-main",
+              "title": "Main",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w15-mon-s1",
+                  "id": "page-w9-main-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1252,14 +928,14 @@
               ]
             },
             {
-              "id": "page-w15-wed",
-              "title": "Wednesday",
+              "id": "page-w9-target",
+              "title": "Target",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w15-wed-s1",
+                  "id": "page-w9-target-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1268,14 +944,30 @@
               ]
             },
             {
-              "id": "page-w15-fri",
-              "title": "Friday",
+              "id": "page-w9-assets",
+              "title": "Assets",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w15-fri-s1",
+                  "id": "page-w9-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w9-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w9-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
@@ -1286,19 +978,631 @@
           ]
         },
         {
-          "id": "sub-w15-asgn",
-          "title": "Assignments",
+          "id": "sub-w9-tasks",
+          "title": "Tasks",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w15-asgn1",
-              "title": "Week 15 Assignment",
+              "id": "page-w9-tasks1",
+              "title": "Mission 9 Tasks",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-w15-asgn1-s1",
+                  "id": "page-w9-tasks1-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-session-10",
+      "title": "Session 10",
+      "color": "#b91c1c",
+      "expanded": false,
+      "subsections": [
+        {
+          "id": "sub-w10-brf",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w10-main",
+              "title": "Main",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w10-main-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w10-target",
+              "title": "Target",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w10-target-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w10-assets",
+              "title": "Assets",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w10-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w10-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w10-update-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sub-w10-tasks",
+          "title": "Tasks",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w10-tasks1",
+              "title": "Mission 10 Tasks",
+              "published": true,
+              "format": "a4",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w10-tasks1-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-session-11",
+      "title": "Session 11",
+      "color": "#7f1d1d",
+      "expanded": false,
+      "subsections": [
+        {
+          "id": "sub-w11-brf",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w11-main",
+              "title": "Main",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w11-main-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w11-target",
+              "title": "Target",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w11-target-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w11-assets",
+              "title": "Assets",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w11-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w11-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w11-update-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sub-w11-tasks",
+          "title": "Tasks",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w11-tasks1",
+              "title": "Mission 11 Tasks",
+              "published": true,
+              "format": "a4",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w11-tasks1-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-session-12",
+      "title": "Session 12",
+      "color": "#a16207",
+      "expanded": false,
+      "subsections": [
+        {
+          "id": "sub-w12-brf",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w12-main",
+              "title": "Main",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w12-main-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w12-target",
+              "title": "Target",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w12-target-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w12-assets",
+              "title": "Assets",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w12-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w12-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w12-update-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sub-w12-tasks",
+          "title": "Tasks",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w12-tasks1",
+              "title": "Mission 12 Tasks",
+              "published": true,
+              "format": "a4",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w12-tasks1-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-session-13",
+      "title": "Session 13",
+      "color": "#800000",
+      "expanded": false,
+      "subsections": [
+        {
+          "id": "sub-w13-brf",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w13-main",
+              "title": "Main",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w13-main-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w13-target",
+              "title": "Target",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w13-target-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w13-assets",
+              "title": "Assets",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w13-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w13-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w13-update-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sub-w13-tasks",
+          "title": "Tasks",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w13-tasks1",
+              "title": "Mission 13 Tasks",
+              "published": true,
+              "format": "a4",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w13-tasks1-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-session-14",
+      "title": "Session 14",
+      "color": "#991b1b",
+      "expanded": false,
+      "subsections": [
+        {
+          "id": "sub-w14-brf",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w14-main",
+              "title": "Main",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w14-main-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w14-target",
+              "title": "Target",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w14-target-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w14-assets",
+              "title": "Assets",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w14-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w14-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w14-update-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sub-w14-tasks",
+          "title": "Tasks",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w14-tasks1",
+              "title": "Mission 14 Tasks",
+              "published": true,
+              "format": "a4",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w14-tasks1-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-session-15",
+      "title": "Session 15",
+      "color": "#660000",
+      "expanded": false,
+      "subsections": [
+        {
+          "id": "sub-w15-brf",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w15-main",
+              "title": "Main",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w15-main-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w15-target",
+              "title": "Target",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w15-target-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w15-assets",
+              "title": "Assets",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w15-assets-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-w15-update",
+              "title": "Update",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w15-update-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sub-w15-tasks",
+          "title": "Tasks",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-w15-tasks1",
+              "title": "Mission 15 Tasks",
+              "published": true,
+              "format": "a4",
+              "updatedAt": 1796091990725,
+              "slides": [
+                {
+                  "id": "page-w15-tasks1-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
