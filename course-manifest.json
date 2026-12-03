@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "ENGR 000 — Made Up Engineering Course",
-  "exportedAt": "2026-12-03T07:35:47.790Z",
+  "exportedAt": "2026-12-03T08:54:57.735Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -21,7 +21,7 @@
       "id": "sec-campaign-info",
       "title": "campaign info",
       "color": "#800000",
-      "expanded": false,
+      "expanded": true,
       "subsections": [
         {
           "id": "sub-syllabus",
@@ -29,28 +29,17 @@
           "expanded": true,
           "pages": [
             {
-              "id": "page-syllabus",
-              "title": "Syllabus & Policies",
+              "id": "page-1796288015465",
+              "title": "Premise",
               "published": true,
-              "format": "a4",
-              "updatedAt": 1796091990725,
+              "format": "16:9",
+              "updatedAt": 1796288015465,
               "slides": [
                 {
-                  "id": "page-syllabus-s1",
-                  "format": "a4",
+                  "id": "slide-1796288015465",
+                  "format": "16:9",
                   "grid": "dots",
-                  "cards": [
-                    {
-                      "id": "card-syllabus-intro",
-                      "type": "markdown",
-                      "title": "Course Overview",
-                      "x": 56,
-                      "y": 52,
-                      "w": 682,
-                      "h": 260,
-                      "content": "# ENGR 101 — Engineering Mechanics & Analysis\n\nWelcome to **EngNotes**. Use the **Notebook** drawer on the left to navigate weekly lectures and assignments, annotate live with your **Surface Pen / S Pen**, or run **Python + NumPy + Matplotlib** code blocks directly in the browser.\n\n- **Governing Equation:** $m\\ddot{x} + c\\dot{x} + kx = F_0\\cos(\\omega t)$\n- **Press `▶ Present`** for clean fullscreen lecture delivery."
-                    }
-                  ],
+                  "cards": [],
                   "strokes": []
                 }
               ]
@@ -90,7 +79,7 @@
                       "y": 52,
                       "w": 534,
                       "h": 211,
-                      "content": "# Week 1 — Monday Lecture\n\n### Learning Objectives\n- Formulate equations of motion for 1-DOF mechanical systems\n- Evaluate natural frequency $\\omega_n = \\sqrt{k/m}$ and damping ratio $\\zeta = \\frac{c}{2\\sqrt{km}}$\n- Simulate step and harmonic responses interactively"
+                      "content": "# Operation Wallclimber\n"
                     },
                     {
                       "id": "card-1796092022956",
